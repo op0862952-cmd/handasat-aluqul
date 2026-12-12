@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>هندسة العقول المبدعة — الابتدائية الثامنة عشر للصفوف العليا في ينبع البحر</title>
+  <meta name="description" content="ورشة تربوية إلكترونية تفاعلية بعنوان هندسة العقول المبدعة: من التفكير التقليدي إلى الابتكار والإبداع داخل الصف — إعداد وتقديم: عبير صالح السناني" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="manifest" href="manifest.json" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_SA" />
+  <meta property="og:title" content="هندسة العقول المبدعة — ورشة تربوية إلكترونية تفاعلية" />
+  <meta property="og:description" content="من التفكير التقليدي إلى الابتكار والإبداع داخل الصف · إعداد وتقديم: عبير صالح السناني · مديرة المدرسة: سلوى العرفي" />
+  <meta property="og:url" content="https://handasat-aluqul-yanbu.netlify.app/" />
+  <meta property="og:image" content="https://handasat-aluqul-yanbu.netlify.app/assets/og-share.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="هندسة العقول المبدعة" />
+  <meta name="twitter:description" content="من التفكير التقليدي إلى الابتكار والإبداع داخل الصف — إعداد وتقديم: عبير صالح السناني" />
+  <meta name="twitter:image" content="https://handasat-aluqul-yanbu.netlify.app/assets/og-share.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Splash Screen -->
+  <div id="splash" class="splash" role="status" aria-label="جاري التحميل">
+    <svg class="splash-brain" viewBox="0 0 120 120" aria-hidden="true">
+      <path d="M60 18 C38 18 24 34 24 54 C24 68 32 78 40 84 L40 98 C40 102 44 105 48 105 L72 105 C76 105 80 102 80 98 L80 84 C88 78 96 68 96 54 C96 34 82 18 60 18 Z" fill="none" stroke="#D4AF67" stroke-width="3"/>
+      <path d="M60 22 L60 88 M38 48 C48 42 56 48 60 54 C64 48 72 42 82 48 M40 68 C48 72 56 68 60 64 C64 68 72 72 80 68" fill="none" stroke="#9561DE" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="60" cy="54" r="5" fill="#F4D996"/>
+    </svg>
+    <div class="splash-title">هندسة العقول المبدعة</div>
+    <p class="splash-sub">رحلة إبداعكِ تبدأ الآن</p>
+    <button id="splashSkip" class="splash-skip" type="button">تخطي</button>
+  </div>
+
+  <!-- Official Ministry Strip -->
+  <div class="official-strip">
+    <img id="moeLogoTop" class="hidden" alt="شعار وزارة التعليم" />
+    <span>المملكة العربية السعودية · وزارة التعليم · <strong id="hdrSchool">الابتدائية الثامنة عشر للصفوف العليا في ينبع البحر</strong></span>
+    <span id="hdrDateBadge" class="hidden"></span>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="brand" data-nav="home">
+        <svg viewBox="0 0 48 48" width="38" height="38" aria-hidden="true">
+          <rect width="48" height="48" rx="12" fill="#141B38" stroke="#D4AF67" stroke-width="1.5"/>
+          <path d="M24 10c-6 0-10 4-10 9 0 3 1.5 5 3 6.5V31a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3v-5.5c1.5-1.5 3-3.5 3-6.5 0-5-4-9-10-9z" fill="none" stroke="#D4AF67" stroke-width="2.2"/>
+          <circle cx="24" cy="19" r="3" fill="#9561DE"/>
+        </svg>
+        <div>
+          <div class="brand-title">هندسة العقول المبدعة</div>
+          <span class="brand-sub">إعداد وتقديم: عبير صالح السناني</span>
+        </div>
+      </div>
+
+      <nav class="nav-links" aria-label="القائمة الرئيسية">
+        <button class="nav-btn active" data-nav="home" type="button">الرئيسية</button>
+        <button class="nav-btn" data-nav="about" type="button">عن الورشة</button>
+        <button class="nav-btn" data-nav="objectives" type="button">أهداف الورشة</button>
+        <button class="nav-btn" data-nav="map" type="button">الرحلة التدريبية</button>
+        <button class="nav-btn" data-nav="library" type="button">مكتبة الإبداع</button>
+        <button class="nav-btn" data-nav="impact" type="button">جدار الأثر</button>
+        <button class="nav-btn" data-nav="portfolio" type="button">ملف رحلتي</button>
+        <button class="nav-btn" data-nav="verify" type="button">التحقق من الشهادة</button>
+        <button class="nav-btn admin-entry" data-nav="admin" type="button">دخول الإدارة</button>
+        <button id="toggleMotion" class="nav-btn" type="button" title="تقليل الحركة">تقليل الحركة</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Persistent Participant Progress Bar -->
+  <div id="progressHud" class="progress-hud hidden">
+    <div class="hud-inner">
+      <div class="hud-chips">
+        <span class="hud-chip">المشاركة: <b id="hudName">-</b></span>
+        <span class="hud-chip">الرمز: <b id="hudCode">-</b></span>
+        <span class="hud-chip">المحطات: <b id="hudStations">0 / 8</b></span>
+        <span class="hud-chip">النقاط: <b id="hudPoints">0 / 100</b></span>
+        <span class="hud-chip">الشارات: <b id="hudBadges">0 / 8</b></span>
+        <span class="hud-chip">المحطة الحالية: <b id="hudCurrent">-</b></span>
+      </div>
+      <div style="display:flex;align-items:center;gap:10px;">
+        <div class="hud-bar-wrap"><div id="hudBarFill" class="hud-bar-fill"></div></div>
+        <b id="hudPct" style="color:var(--gold-bright);">0%</b>
+        <button id="hudSwitchUser" class="btn btn-outline" style="padding:3px 10px;font-size:0.74rem;" type="button">مشاركة جديدة</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main SPA View Container -->
+  <main id="appView" class="page-shell"></main>
+
+  <!-- Footer -->
+  <footer class="footer no-print">
+    <p><strong>هندسة العقول المبدعة</strong> — من التفكير التقليدي إلى الابتكار والإبداع داخل الصف</p>
+    <p>الابتدائية الثامنة عشر للصفوف العليا في ينبع البحر · إعداد وتقديم: <strong>عبير صالح السناني</strong> · مديرة المدرسة: <strong>سلوى العرفي</strong></p>
+    <p style="margin-top:8px;">
+      <button id="openPrivacyBtn" class="btn btn-outline" style="padding:4px 14px;font-size:0.78rem;" type="button">سياسة الخصوصية وحماية البيانات</button>
+    </p>
+  </footer>
+
+  <!-- Badge Celebration Modal -->
+  <div id="badgeModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card" style="text-align:center;">
+      <div class="modal-head">
+        <h3>تهانينا! شارة إنجاز جديدة</h3>
+        <button class="close-x" onclick="document.getElementById('badgeModal').classList.add('hidden')" type="button">✕</button>
+      </div>
+      <div class="modal-body" id="badgeModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Intro Storyboard Modal -->
+  <div id="introVideoModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card wide">
+      <div class="modal-head">
+        <h3>العرض التعريفي المتحرك — هندسة العقول المبدعة</h3>
+        <button id="closeIntroModal" class="close-x" type="button">✕</button>
+      </div>
+      <div class="modal-body" id="introModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Privacy Policy Modal -->
+  <div id="privacyModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>سياسة الخصوصية وأمن المعلومات</h3>
+        <button class="close-x" onclick="document.getElementById('privacyModal').classList.add('hidden')" type="button">✕</button>
+      </div>
+      <div class="modal-body">
+        <p>تلتزم منصة «هندسة العقول المبدعة» بحماية خصوصية المشاركات وفق السياسات التعليمية المعمول بها:</p>
+        <ul style="padding-right:20px;margin-top:10px;display:grid;gap:8px;">
+          <li>لا تطلب المنصة أرقام الهوية الوطنية أو أرقام الجوال أو أي بيانات شخصية غير لازمة.</li>
+          <li>يُستخدم الاسم الثلاثي والبيانات المهنية حصريًا لتوثيق التقدم وإصدار شهادة الإتمام والتقارير الإحصائية للإدارة.</li>
+          <li>لا تُنشر نتائج الاختبارات أو أسماء المشاركات علنًا للزوار إلا بموافقتهن الصريحة في جدار الأثر أو التحقق من الشهادة.</li>
+          <li>يُحظر إدخال بيانات الطالبات الشخصية في الأنشطة أو أدوات الذكاء الاصطناعي.</li>
+          <li>يحق للمشاركة طلب تعديل بياناتها أو حذفها عبر إدارة الورشة (عبير صالح السناني).</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data-content.js"></script>
+  <script src="library-docs.js"></script>
+  <script src="cert-poster-reports.js"></script>
+  <script src="admin.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

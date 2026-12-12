@@ -1,0 +1,10 @@
+{
+  "name": "handasat-aluqul",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ورشة هندسة العقول المبدعة — الابتدائية الثامنة عشر للصفوف العليا في ينبع البحر | إعداد وتقديم: عبير صالح السناني",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0",
+    "@netlify/functions": "^3.0.0"
+  }
+}

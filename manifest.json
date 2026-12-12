@@ -1,0 +1,18 @@
+{
+  "name": "هندسة العقول المبدعة",
+  "short_name": "هندسة العقول",
+  "description": "من التفكير التقليدي إلى الابتكار والإبداع داخل الصف — إعداد وتقديم: عبير صالح السناني",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B1026",
+  "theme_color": "#10152E",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
