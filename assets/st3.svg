@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <radialGradient id="bg3" cx="50%" cy="50%" r="70%"><stop offset="0%" stop-color="#2a154d"/><stop offset="65%" stop-color="#10152E"/><stop offset="100%" stop-color="#0B1026"/></radialGradient>
+    <linearGradient id="gold3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F4D996"/><stop offset="100%" stop-color="#D4AF67"/></linearGradient>
+    <filter id="glow3"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg3)"/>
+  <!-- Shattering Geometric Cage Lines -->
+  <g stroke="#9561DE" stroke-width="2.5" stroke-opacity="0.55" fill="none">
+    <polygon points="240,100 320,70 300,150"/><polygon points="560,100 480,70 500,150"/>
+    <polygon points="210,270 290,240 270,340"/><polygon points="590,270 510,240 530,340"/>
+    <path d="M290 120 L345 170 M510 120 L455 170 M280 310 L340 265 M520 310 L460 265" stroke="#F4D996" stroke-dasharray="8 6"/>
+  </g>
+  <!-- Radiant Liberated Brain -->
+  <g filter="url(#glow3)">
+    <circle cx="400" cy="225" r="95" fill="#6336A6" fill-opacity="0.32" stroke="url(#gold3)" stroke-width="3.5"/>
+    <path d="M350 215c0-35 28-55 50-55s50 20 50 55c0 28-20 48-50 48s-50-20-50-48z" fill="#9561DE" fill-opacity="0.45" stroke="#F4D996" stroke-width="2.5"/>
+    <path d="M400 160v103M368 195c16 8 48 8 64 0M365 228c20-8 50-8 70 0" stroke="#F4D996" stroke-width="2" fill="none"/>
+  </g>
+  <!-- Flying Golden Shards -->
+  <g fill="url(#gold3)" opacity="0.9">
+    <polygon points="150,150 175,142 168,168"/><polygon points="650,150 625,142 632,168"/>
+    <polygon points="180,350 202,340 196,365"/><polygon points="620,350 598,340 604,365"/>
+    <circle cx="320" cy="85" r="4"/><circle cx="480" cy="85" r="4"/><circle cx="140" cy="240" r="5"/><circle cx="660" cy="240" r="5"/>
+  </g>
+</svg>

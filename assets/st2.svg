@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <radialGradient id="bg2" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#22174a"/><stop offset="60%" stop-color="#10152E"/><stop offset="100%" stop-color="#0B1026"/>
+    </radialGradient>
+    <linearGradient id="gold2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F4D996"/><stop offset="100%" stop-color="#D4AF67"/></linearGradient>
+    <linearGradient id="pur2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#C4A7F2"/><stop offset="100%" stop-color="#6336A6"/></linearGradient>
+    <filter id="glow2"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg2)"/>
+  <g stroke="#6336A6" stroke-opacity="0.35" stroke-width="1.5">
+    <path d="M400 225 C310 170 240 120 170 110 M400 225 C490 170 560 120 630 110 M400 225 C280 250 220 310 155 340 M400 225 C520 250 580 310 645 340 M400 225 L400 72" fill="none"/>
+  </g>
+  <g filter="url(#glow2)">
+    <path d="M400 135c-55 0-92 38-92 84 0 32 18 58 42 74l12 32h76l12-32c24-16 42-42 42-74 0-46-37-84-92-84z" fill="url(#pur2)" fill-opacity="0.35" stroke="url(#gold2)" stroke-width="3"/>
+    <path d="M350 205c15-24 45-24 50 0 5-24 35-24 50 0M360 240c18 14 62 14 80 0" fill="none" stroke="#F4D996" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <!-- Floating Idea Lightbulbs -->
+  <g transform="translate(170,110)" filter="url(#glow2)"><circle r="28" fill="#141B38" stroke="url(#gold2)" stroke-width="2.5"/><path d="M0-14a11 11 0 0 0-7 19v6h14v-6a11 11 0 0 0-7-19z" fill="url(#gold2)"/></g>
+  <g transform="translate(630,110)" filter="url(#glow2)"><circle r="28" fill="#141B38" stroke="url(#gold2)" stroke-width="2.5"/><path d="M-14 -6 L0 -12 L14 -6 L14 10 L0 16 L-14 10 Z" fill="none" stroke="#F4D996" stroke-width="2.2"/><line x1="0" y1="-12" x2="0" y2="16" stroke="#F4D996" stroke-width="2"/></g>
+  <g transform="translate(400,72)" filter="url(#glow2)"><circle r="26" fill="#141B38" stroke="#9561DE" stroke-width="2.5"/><path d="M-4 -8c0-6 10-6 10 0 0 4-5 5-5 9m0 5v2" fill="none" stroke="#F4D996" stroke-width="3" stroke-linecap="round"/></g>
+  <g transform="translate(155,340)"><circle r="24" fill="#141B38" stroke="#9561DE" stroke-width="2"/><polygon points="0,-12 4,-4 12,-3 6,3 8,12 0,7 -8,12 -6,3 -12,-3 -4,-4" fill="url(#gold2)"/></g>
+  <g transform="translate(645,340)"><circle r="24" fill="#141B38" stroke="url(#gold2)" stroke-width="2"/><circle r="10" fill="none" stroke="#C4A7F2" stroke-width="2.5"/><circle r="4" fill="#F4D996"/></g>
+</svg>

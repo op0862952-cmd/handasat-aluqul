@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bgTrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1e293b"/><stop offset="100%" stop-color="#0f172a"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgTrad)"/>
+  <!-- Traditional Static Board -->
+  <rect x="200" y="38" width="400" height="145" rx="8" fill="#1e3a2f" stroke="#94a3b8" stroke-width="5"/>
+  <path d="M240 82h320M240 112h260M240 142h210" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+  <!-- Rigid Straight Desk Rows (One-Way Arrows) -->
+  <g stroke="#64748b" stroke-width="3" fill="none">
+    <line x1="400" y1="195" x2="400" y2="232"/><polygon points="392,226 408,226 400,240" fill="#64748b"/>
+  </g>
+  <g fill="#334155" stroke="#64748b" stroke-width="2">
+    <rect x="160" y="258" width="110" height="52" rx="6"/><rect x="345" y="258" width="110" height="52" rx="6"/><rect x="530" y="258" width="110" height="52" rx="6"/>
+    <rect x="160" y="344" width="110" height="52" rx="6"/><rect x="345" y="344" width="110" height="52" rx="6"/><rect x="530" y="344" width="110" height="52" rx="6"/>
+  </g>
+  <!-- Passive Uniform Nodes -->
+  <g fill="#94a3b8">
+    <circle cx="215" cy="248" r="12"/><circle cx="400" cy="248" r="12"/><circle cx="585" cy="248" r="12"/>
+    <circle cx="215" cy="334" r="12"/><circle cx="400" cy="334" r="12"/><circle cx="585" cy="334" r="12"/>
+  </g>
+</svg>

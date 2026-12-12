@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <radialGradient id="bgCre" cx="50%" cy="40%" r="70%"><stop offset="0%" stop-color="#2c1d59"/><stop offset="100%" stop-color="#0B1026"/></radialGradient>
+    <linearGradient id="goldCre" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F4D996"/><stop offset="100%" stop-color="#D4AF67"/></linearGradient>
+    <filter id="glowCre"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgCre)"/>
+  <!-- Interactive Smart Display -->
+  <rect x="190" y="34" width="420" height="142" rx="16" fill="#141B38" stroke="url(#goldCre)" stroke-width="3.5" filter="url(#glowCre)"/>
+  <circle cx="400" cy="105" r="38" fill="#6336A6" stroke="#F4D996" stroke-width="2.5"/>
+  <path d="M386 102c0-10 28-10 28 0 0 8-8 10-8 16h-12c0-6-8-8-8-16z" fill="#F4D996"/>
+  <!-- Collaborative Round Pods with Multi-Way Neural Connections -->
+  <g stroke="#9561DE" stroke-width="2.5" stroke-dasharray="5 5">
+    <line x1="230" y1="305" x2="400" y2="176"/><line x1="570" y1="305" x2="400" y2="176"/><line x1="230" y1="305" x2="570" y2="305"/>
+  </g>
+  <g transform="translate(230,315)">
+    <circle r="56" fill="#141B38" stroke="#9561DE" stroke-width="3"/>
+    <circle cx="-36" cy="-36" r="14" fill="#F4D996"/><circle cx="36" cy="-36" r="14" fill="#C4A7F2"/>
+    <circle cx="-36" cy="36" r="14" fill="#9561DE"/><circle cx="36" cy="36" r="14" fill="#D4AF67"/>
+  </g>
+  <g transform="translate(570,315)">
+    <circle r="56" fill="#141B38" stroke="url(#goldCre)" stroke-width="3"/>
+    <circle cx="-36" cy="-36" r="14" fill="#C4A7F2"/><circle cx="36" cy="-36" r="14" fill="#F4D996"/>
+    <circle cx="-36" cy="36" r="14" fill="#D4AF67"/><circle cx="36" cy="36" r="14" fill="#9561DE"/>
+  </g>
+</svg>

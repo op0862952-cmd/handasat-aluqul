@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <radialGradient id="bg7" cx="50%" cy="50%" r="70%"><stop offset="0%" stop-color="#2b1952"/><stop offset="100%" stop-color="#0B1026"/></radialGradient>
+    <linearGradient id="gold7" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F4D996"/><stop offset="100%" stop-color="#D4AF67"/></linearGradient>
+    <filter id="glow7"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg7)"/>
+  <!-- Golden Wheel Emblem -->
+  <g transform="translate(275,225)" filter="url(#glow7)">
+    <circle r="112" fill="#141B38" stroke="url(#gold7)" stroke-width="6"/>
+    <circle r="86" fill="#6336A6" fill-opacity="0.4" stroke="#9561DE" stroke-width="2"/>
+    <g stroke="#D4AF67" stroke-width="1.5" opacity="0.7">
+      <line x1="-112" y1="0" x2="112" y2="0"/><line x1="0" y1="-112" x2="0" y2="112"/>
+      <line x1="-79" y1="-79" x2="79" y2="79"/><line x1="79" y1="-79" x2="-79" y2="79"/>
+    </g>
+    <circle r="24" fill="url(#gold7)"/>
+  </g>
+  <!-- Golden Trophy & Keys -->
+  <g transform="translate(555,235)" filter="url(#glow7)">
+    <path d="M-48 -70h96v36c0 30-22 52-48 52s-48-22-48-52v-36z" fill="url(#gold7)"/>
+    <path d="M-48 -56c-22 0-24 30 0 34M48 -56c22 0 24 30 0 34" fill="none" stroke="#F4D996" stroke-width="5"/>
+    <rect x="-12" y="18" width="24" height="34" fill="#D4AF67"/>
+    <rect x="-42" y="52" width="84" height="18" rx="6" fill="url(#gold7)"/>
+  </g>
+  <!-- Puzzle & Keys -->
+  <g transform="translate(555,105)" stroke="url(#gold7)" stroke-width="3" fill="none">
+    <circle cx="-40" cy="0" r="14"/><line x1="-26" y1="0" x2="10" y2="0"/><line x1="2" y1="0" x2="2" y2="10"/><line x1="10" y1="0" x2="10" y2="10"/>
+  </g>
+</svg>

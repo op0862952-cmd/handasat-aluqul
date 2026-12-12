@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <radialGradient id="bg6" cx="50%" cy="50%" r="70%"><stop offset="0%" stop-color="#1c2754"/><stop offset="100%" stop-color="#0B1026"/></radialGradient>
+    <linearGradient id="gold6" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F4D996"/><stop offset="100%" stop-color="#D4AF67"/></linearGradient>
+    <filter id="glow6"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg6)"/>
+  <g stroke="#9561DE" stroke-opacity="0.3" stroke-width="1.5" fill="none">
+    <path d="M120 120h150l45 45M680 120H530l-45 45M140 340h130l40-40M660 340H530l-40-40"/>
+  </g>
+  <!-- Sleek Educational AI Robot -->
+  <g transform="translate(400,225)" filter="url(#glow6)">
+    <rect x="-56" y="-85" width="112" height="82" rx="26" fill="#F5F1E9" stroke="url(#gold6)" stroke-width="3"/>
+    <rect x="-40" y="-66" width="80" height="44" rx="14" fill="#10152E"/>
+    <circle cx="-18" cy="-44" r="7" fill="#9561DE"/><circle cx="18" cy="-44" r="7" fill="#9561DE"/>
+    <path d="M-12 -31c8 6 16 6 24 0" fill="none" stroke="#F4D996" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="0" y1="-85" x2="0" y2="-108" stroke="url(#gold6)" stroke-width="3"/><circle cx="0" cy="-114" r="7" fill="#F4D996"/>
+    <rect x="-64" y="6" width="128" height="110" rx="28" fill="#141B38" stroke="#9561DE" stroke-width="3"/>
+    <circle cx="0" cy="56" r="24" fill="#6336A6" stroke="url(#gold6)" stroke-width="2.5"/>
+    <polygon points="0,42 5,52 15,54 8,61 10,71 0,66 -10,71 -8,61 -15,54 -5,52" fill="#F4D996"/>
+  </g>
+  <!-- Holographic Screens -->
+  <rect x="115" y="135" width="145" height="98" rx="14" fill="#141B38" fill-opacity="0.85" stroke="#9561DE" stroke-width="2"/>
+  <rect x="540" y="135" width="145" height="98" rx="14" fill="#141B38" fill-opacity="0.85" stroke="url(#gold6)" stroke-width="2"/>
+  <path d="M135 165h95M135 185h70M135 205h85" stroke="#C4A7F2" stroke-width="4" stroke-linecap="round"/>
+  <path d="M560 165h95M560 185h65M560 205h80" stroke="#F4D996" stroke-width="4" stroke-linecap="round"/>
+</svg>

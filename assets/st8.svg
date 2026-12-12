@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <radialGradient id="bg8" cx="50%" cy="45%" r="70%"><stop offset="0%" stop-color="#351d5e"/><stop offset="100%" stop-color="#0B1026"/></radialGradient>
+    <linearGradient id="gold8" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F4D996"/><stop offset="100%" stop-color="#D4AF67"/></linearGradient>
+    <filter id="glow8"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg8)"/>
+  <!-- Celebratory Certificate Frame + Trophy -->
+  <rect x="200" y="95" width="400" height="250" rx="18" fill="#F5F1E9" stroke="url(#gold8)" stroke-width="6" filter="url(#glow8)"/>
+  <rect x="216" y="111" width="368" height="218" rx="10" fill="none" stroke="#6336A6" stroke-width="2" stroke-dasharray="6 4"/>
+  <g transform="translate(400,200)">
+    <circle r="44" fill="#10152E" stroke="url(#gold8)" stroke-width="3"/>
+    <polygon points="0,-24 7,-7 25,-5 12,7 16,24 0,15 -16,24 -12,7 -25,-5 -7,-7" fill="url(#gold8)"/>
+  </g>
+  <path d="M295 275h210M330 298h140" stroke="#6336A6" stroke-width="6" stroke-linecap="round"/>
+  <!-- Floating Golden Stars -->
+  <g fill="url(#gold8)" filter="url(#glow8)">
+    <polygon points="130,110 137,125 154,127 141,138 145,154 130,146 115,154 119,138 106,127 123,125"/>
+    <polygon points="670,110 677,125 694,127 681,138 685,154 670,146 655,154 659,138 646,127 663,125"/>
+    <circle cx="145" cy="310" r="6"/><circle cx="655" cy="310" r="6"/><circle cx="400" cy="52" r="7"/>
+  </g>
+</svg>

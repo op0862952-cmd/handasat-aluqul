@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <radialGradient id="bg5" cx="50%" cy="45%" r="70%"><stop offset="0%" stop-color="#1f2354"/><stop offset="100%" stop-color="#0B1026"/></radialGradient>
+    <linearGradient id="gold5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F4D996"/><stop offset="100%" stop-color="#D4AF67"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg5)"/>
+  <!-- Digital Lab Stage Pedestal -->
+  <ellipse cx="400" cy="365" rx="280" ry="34" fill="#141B38" stroke="url(#gold5)" stroke-width="2.5"/>
+  <!-- Six Thinking Hats in exact 6 colors -->
+  <g transform="translate(150,150)"><ellipse cx="0" cy="18" rx="34" ry="11" fill="#e2e8f0"/><path d="M-22 15c0-24 44-24 44 0z" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/></g>
+  <g transform="translate(250,120)"><ellipse cx="0" cy="18" rx="34" ry="11" fill="#b91c1c"/><path d="M-22 15c0-24 44-24 44 0z" fill="#ef4444"/></g>
+  <g transform="translate(350,105)"><ellipse cx="0" cy="18" rx="34" ry="11" fill="#0f172a"/><path d="M-22 15c0-24 44-24 44 0z" fill="#1e293b" stroke="#64748b" stroke-width="1.5"/></g>
+  <g transform="translate(450,105)"><ellipse cx="0" cy="18" rx="34" ry="11" fill="#ca8a04"/><path d="M-22 15c0-24 44-24 44 0z" fill="#facc15"/></g>
+  <g transform="translate(550,120)"><ellipse cx="0" cy="18" rx="34" ry="11" fill="#15803d"/><path d="M-22 15c0-24 44-24 44 0z" fill="#22c55e"/></g>
+  <g transform="translate(650,150)"><ellipse cx="0" cy="18" rx="34" ry="11" fill="#1d4ed8"/><path d="M-22 15c0-24 44-24 44 0z" fill="#3b82f6"/></g>
+  <!-- SCAMPER Cards Fan + Brainstorm Board -->
+  <g transform="translate(400,275)">
+    <rect x="-150" y="-42" width="300" height="84" rx="14" fill="#141B38" stroke="#9561DE" stroke-width="2"/>
+    <rect x="-126" y="-24" width="52" height="48" rx="8" fill="#6336A6" stroke="url(#gold5)" stroke-width="1.5"/>
+    <rect x="-58" y="-24" width="52" height="48" rx="8" fill="#6336A6" stroke="url(#gold5)" stroke-width="1.5"/>
+    <rect x="10" y="-24" width="52" height="48" rx="8" fill="#6336A6" stroke="url(#gold5)" stroke-width="1.5"/>
+    <rect x="78" y="-24" width="52" height="48" rx="8" fill="#D4AF67" stroke="#F4D996" stroke-width="1.5"/>
+  </g>
+</svg>
